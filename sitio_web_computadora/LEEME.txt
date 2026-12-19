@@ -1,0 +1,32 @@
+SITIO WEB EDUCATIVO: TECNOGUÍA
+================================
+
+ARCHIVOS
+- index.html: portada con banner animado.
+- historia.html: página 1, historia y evolución de la PC.
+- internos.html: página 2, componentes internos.
+- externos.html: página 3, componentes externos y periféricos.
+- funcionamiento.html: página 4, funcionamiento, conclusión y fuentes.
+- css/estilos.css: colores pastel, diseño adaptable y animaciones.
+
+CÓMO ABRIR
+1. Descarga y descomprime la carpeta.
+2. Abre index.html con Chrome, Edge o Firefox.
+3. Usa el menú superior para navegar entre las páginas.
+
+CÓMO PERSONALIZAR
+- En index.html, reemplaza los textos de ejemplo de la portada con tu nombre,
+  curso, asignatura, docente y año lectivo. Puedes añadir esos datos debajo
+  del título principal si tu profesora los exige.
+- Para cambiar los colores, abre css/estilos.css y modifica las variables
+  que aparecen al principio: --lavender, --pink, --mint, --peach y --purple.
+- El banner se mueve gracias a la animación CSS llamada "marquee".
+- Si quieres cambiar el texto del banner, edita los elementos dentro de
+  <div class="banner-track"> en index.html.
+
+IMPORTANTE
+El sitio tiene una portada y exactamente cuatro páginas de contenido.
+El menú aparece en todas las páginas y permite volver a Inicio.
+Las imágenes decorativas principales están hechas con CSS y símbolos, por lo
+que no dependen de que carguen imágenes externas. Los enlaces de fuentes
+de la última página son externos.
